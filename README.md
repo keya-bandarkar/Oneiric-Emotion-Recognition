@@ -35,12 +35,11 @@ This project supports research in sleep analysis, affective computing, mental he
 
 ## 📁 Project Structure
 
-dream-eeg-nightmare-detection/
-    data/
-        # Extracted_EEG_Features
-    notebooks/
-        # Experiment notebooks and exploration
-
+    dream-eeg-nightmare-detection/
+        data/
+        │──Extracted_EEG_Features
+       notebooks/
+       │──oneirology-using-dream-dataset.ipynb
        models/
        │── EEG_Emotion_DNN_Model.h5
        │── EEG_Emotion_LightGBM_Model.pkl
